@@ -1,37 +1,366 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>last.fm - Music</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div id="root">
+        <header class="header">
+            <div class="header__content container">
+                <a href="/" class="header__logo">last.fm</a>
+                <nav class="header__nav">
+                    <ul class="header__menu">
+                        <li class="header__menu-item"><a href="#" class="header__menu-link">Home</a></li>
+                        <li class="header__menu-item"><a href="#" class="header__menu-link">Live</a></li>
+                        <li class="header__menu-item"><a href="#" class="header__menu-link header__menu-link--active">Music</a></li>
+                        <li class="header__menu-item"><a href="#" class="header__menu-link">Charts</a></li>
+                        <li class="header__menu-item"><a href="#" class="header__menu-link">Events</a></li>
+                        <li class="header__menu-item"><a href="#" class="header__menu-link">Features</a></li>
+                    </ul>
+                </nav>
+                <div class="header__actions">
+                    <button class="header__search-button" aria-label="Поиск"></button>
+                    <button class="header__user-button" aria-label="Профиль"></button>
+                </div>
+            </div>
+        </header>
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+        <main class="main container">
+            <h1 class="page-title">Music</h1>
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+            <section class="artist-chart">
+                <h2 class="section-title artist-chart__title">Hot right now</h2>
+                <div class="artist-chart__list">
+                    <article class="artist-card">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/ff0000/ffffff?text=Kanye+West" alt="Kanye West" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">Kanye West</h3>
+                            <p class="artist-card__info">hip-hop · rap · hip-hop · trap</p>
+                        </a>
+                    </article>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-  </body>
+                    <article class="artist-card">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/0000ff/ffffff?text=J-hope" alt="J-hope" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">J-hope</h3>
+                            <p class="artist-card__info">k-pop · hip-hop · korean</p>
+                        </a>
+                    </article>
+
+                    <article class="artist-card">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/00ff00/ffffff?text=The+Weeknd" alt="The Weeknd" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">The Weeknd</h3>
+                            <p class="artist-card__info">rnb · electronic · canadian</p>
+                        </a>
+                    </article>
+
+                    <article class="artist-card">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/ffff00/000000?text=Tyler" alt="Tyler, the Creator" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">Tyler, the Creator</h3>
+                            <p class="artist-card__info">hip-hop · rap · offspring</p>
+                        </a>
+                    </article>
+                    <article class="artist-card is-hidden-mobile">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/ff00ff/ffffff?text=Drake" alt="Drake" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">Drake</h3>
+                            <p class="artist-card__info">hip-hop · pop · rnb</p>
+                        </a>
+                    </article>
+                    <article class="artist-card is-hidden-mobile">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/00ffff/000000?text=Steve+Lacy" alt="Steve Lacy" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">Steve Lacy</h3>
+                            <p class="artist-card__info">freeslazz · jazz · lo-fi-hiphop</p>
+                        </a>
+                    </article>
+                    <article class="artist-card is-hidden-mobile">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/808080/ffffff?text=Playboi+Carti" alt="Playboi Carti" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">Playboi Carti</h3>
+                            <p class="artist-card__info">trap · hip-hop · cloud-rap</p>
+                        </a>
+                    </article>
+                    <article class="artist-card is-hidden-mobile">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/4b0082/ffffff?text=Kendrick+Lamar" alt="Kendrick Lamar" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">Kendrick Lamar</h3>
+                            <p class="artist-card__info">rap · hip-hop · trap · hip-hop</p>
+                        </a>
+                    </article>
+                    <article class="artist-card is-hidden-mobile">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/ffa500/000000?text=Joji" alt="Joji" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">Joji</h3>
+                            <p class="artist-card__info">rnb · hip-hop · pop</p>
+                        </a>
+                    </article>
+                    <article class="artist-card is-hidden-mobile">
+                        <a href="#" class="artist-card__link">
+                            <div class="artist-card__image-container">
+                                <img src="https://via.placeholder.com/150/ee82ee/ffffff?text=Lana+Del+Rey" alt="Lana Del Rey" class="artist-card__image">
+                            </div>
+                            <h3 class="artist-card__name">Lana Del Rey</h3>
+                            <p class="artist-card__info">indie-pop · female-vocalists</p>
+                        </a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="track-chart">
+                <h2 class="section-title track-chart__title">Popular tracks</h2>
+                <div class="track-chart__list">
+                    <ol class="track-chart__column">
+                        <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/ff0000/ffffff?text=1" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">SEXY NUKIM (feat. RM of BTS)</a>
+                                <a href="#" class="track-item__artist">Balming Tiger</a>
+                                <p class="track-item__tags">k-pop · hip-hop · alternative</p>
+                            </div>
+                        </li>
+                         <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/00ff00/ffffff?text=2" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">MORE</a>
+                                <a href="#" class="track-item__artist">j-hope</a>
+                                <p class="track-item__tags">k-pop · rap · hip-hop</p>
+                            </div>
+                        </li>
+                         <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/0000ff/ffffff?text=3" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Yet to Come</a>
+                                <a href="#" class="track-item__artist">BTS</a>
+                                <p class="track-item__tags">k-pop · hip-hop · korean</p>
+                            </div>
+                        </li>
+                         <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/ffff00/000000?text=4" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Bad Decisions (with BTS & Snoop Dogg)</a>
+                                <a href="#" class="track-item__artist">Benny Blanco</a>
+                                <p class="track-item__tags">dance · k-pop · electro-pop</p>
+                            </div>
+                        </li>
+                        <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/ff00ff/ffffff?text=5" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Left and Right (feat. Jung Kook of BTS)</a>
+                                <a href="#" class="track-item__artist">Charlie Puth</a>
+                                <p class="track-item__tags">pop · jungkook · 2022</p>
+                            </div>
+                        </li>
+                        <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/00ffff/000000?text=6" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Pink Venom</a>
+                                <a href="#" class="track-item__artist">BLACKPINK</a>
+                                <p class="track-item__tags">k-pop</p>
+                            </div>
+                        </li>
+                    </ol>
+
+                    <ol class="track-chart__column" start="7">
+                        <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/808080/ffffff?text=7" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">After LIKE</a>
+                                <a href="#" class="track-item__artist">IVE</a>
+                                <p class="track-item__tags">k-pop · dance · party</p>
+                            </div>
+                        </li>
+                         <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/4b0082/ffffff?text=8" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Talk That Talk</a>
+                                <a href="#" class="track-item__artist">TWICE</a>
+                                <p class="track-item__tags">k-pop · hip-hop · korean</p>
+                            </div>
+                        </li>
+                         <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/ffa500/000000?text=9" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Hype Boy</a>
+                                <a href="#" class="track-item__artist">NewJeans</a>
+                                <p class="track-item__tags">k-pop · korean · solo</p>
+                            </div>
+                        </li>
+                         <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/ee82ee/ffffff?text=10" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Bad Habit</a>
+                                <a href="#" class="track-item__artist">Steve Lacy</a>
+                                <p class="track-item__tags">rnb · soul · bedroom-pop</p>
+                            </div>
+                        </li>
+                        <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/b0c4de/000000?text=11" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Talk</a>
+                                <a href="#" class="track-item__artist">TWICE</a>
+                                <p class="track-item__tags">k-pop · feelgood · pop</p>
+                            </div>
+                        </li>
+                        <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/f08080/000000?text=12" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Stay Alive (Prod. SUGA of BTS)</a>
+                                <a href="#" class="track-item__artist">Jung Kook</a>
+                                <p class="track-item__tags">jungkook · bts · pop</p>
+                            </div>
+                        </li>
+                    </ol>
+
+                    <ol class="track-chart__column" start="13">
+                        <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/dda0dd/000000?text=13" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Romantic Homicide</a>
+                                <a href="#" class="track-item__artist">d4vd</a>
+                                <p class="track-item__tags">indie · rnb · rock</p>
+                            </div>
+                        </li>
+                         <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/a9a9a9/ffffff?text=14" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Super Freaky Girl</a>
+                                <a href="#" class="track-item__artist">Nicki Minaj</a>
+                                <p class="track-item__tags">hip-hop · rap · female-rap</p>
+                            </div>
+                        </li>
+                         <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/f0e68c/000000?text=15" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">With You</a>
+                                <a href="#" class="track-item__artist">Jimin</a>
+                                <p class="track-item__tags">k-pop · jimin · ost</p>
+                            </div>
+                        </li>
+                         <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/add8e6/000000?text=16" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">That That (prod. & feat. SUGA of BTS)</a>
+                                <a href="#" class="track-item__artist">PSY</a>
+                                <p class="track-item__tags">k-pop · psych · real-hip-hop</p>
+                            </div>
+                        </li>
+                        <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/90ee90/000000?text=17" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">Olimpsa of us</a>
+                                <a href="#" class="track-item__artist">Eminem</a>
+                                <p class="track-item__tags">hip-hop · ballad · piano</p>
+                            </div>
+                        </li>
+                        <li class="track-item">
+                            <button class="track-item__play-button" aria-label="Воспроизвести"></button>
+                            <img src="https://via.placeholder.com/50/ffb6c1/000000?text=18" alt="Обложка трека" class="track-item__cover">
+                            <div class="track-item__details">
+                                <a href="#" class="track-item__name">YOURS</a>
+                                <a href="#" class="track-item__artist">Jin</a>
+                                <p class="track-item__tags">jin · ballad · k-pop</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer__content container">
+                <nav class="footer__columns">
+                    <div class="footer__column">
+                        <h4 class="footer__heading">COMPANY</h4>
+                        <ul class="footer__list">
+                            <li><a href="#">About Last.fm</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Jobs</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4 class="footer__heading">HELP</h4>
+                        <ul class="footer__list">
+                            <li><a href="#">Track My Music</a></li>
+                            <li><a href="#">Community Support</a></li>
+                            <li><a href="#">Community Guidelines</a></li>
+                            <li><a href="#">Help</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4 class="footer__heading">GOODIES</h4>
+                        <ul class="footer__list">
+                            <li><a href="#">Download Scrobbler</a></li>
+                            <li><a href="#">Developer API</a></li>
+                            <li><a href="#">Free Music Downloads</a></li>
+                            <li><a href="#">Merchandise</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4 class="footer__heading">ACCOUNT</h4>
+                        <ul class="footer__list">
+                            <li><a href="#">Inbox</a></li>
+                            <li><a href="#">Settings</a></li>
+                            <li><a href="#">Last.fm Pro</a></li>
+                            <li><a href="#">Logout</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4 class="footer__heading">FOLLOW US</h4>
+                        <ul class="footer__list">
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="#">Twitter</a></li>
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">YouTube</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                <div class="footer__base">
+                    <p class="footer__copyright">© 2025 Last.fm. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
 </html>
